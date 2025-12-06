@@ -1,0 +1,38 @@
+{% extends "core/base.html" %}
+
+{% block title %}Nova Manutenção{% endblock %}
+
+{% block content %}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+
+        <h3 class="mb-3 text-center">🛠️ Nova Manutenção</h3>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label class="form-label">Equipamento</label>
+                {{ form.equipamento }}
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Data da Manutenção</label>
+                <input type="date" name="data_manutencao" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Descrição</label>
+                {{ form.descricao }}
+            </div>
+
+            <button class="btn btn-success w-100 mt-2">Salvar</button>
+        </form>
+
+        <a href="/manutencoes/" class="btn btn-secondary w-100 mt-3">⬅️ Voltar</a>
+
+    </div>
+</div>
+
+{% endblock %}

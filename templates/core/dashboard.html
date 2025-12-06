@@ -1,0 +1,33 @@
+{% extends "core/base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">Olá, {{ request.user.username }} 👋</h2>
+
+<div class="row justify-content-center g-4">
+
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h5 class="card-title">📦 Equipamentos</h5>
+                <p>Gerencie o cadastro de equipamentos.</p>
+                <a href="/equipamentos/" class="btn btn-primary w-100">Acessar</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h5 class="card-title">🛠️ Manutenções</h5>
+                <p>Controle manutenções agendadas e realizadas.</p>
+                <a href="/manutencoes/" class="btn btn-primary w-100">Acessar</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
